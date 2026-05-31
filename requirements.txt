@@ -1,0 +1,8 @@
+numpy
+pandas
+streamlit
+plotly
+yfinance
+pandas_datareader
+python-dotenv
+requests
