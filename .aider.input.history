@@ -1,0 +1,24 @@
+
+# 2026-06-01 00:59:47.596727
++Create requirements.txt for the US-KR Economic Dashboard project with these dependencies: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then initialize .gitignore to exclude .env, __pycache__, and node_modules.
+
+# 2026-06-01 00:59:47.596786
++Create requirements.txt for the US-KR Economic Dashboard project with these dependencies: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then initialize .gitignore to exclude .env, __pycache__, and node_modules.
+
+# 2026-06-01 01:00:11.207257
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/.
+
+# 2026-06-01 01:00:11.207440
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/.
+
+# 2026-06-01 01:00:26.835596
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/, .venv/
+
+# 2026-06-01 01:00:26.836367
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/, .venv/
+
+# 2026-06-01 01:00:57.657263
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/, .venv/
+
+# 2026-06-01 01:00:57.657336
++Create requirements.txt with: numpy, pandas, streamlit, plotly, yfinance, pandas_datareader, python-dotenv, requests. Then create .gitignore to exclude .env, __pycache__, *.pyc, dist/, build/, .venv/
